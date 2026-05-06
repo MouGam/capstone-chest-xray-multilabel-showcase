@@ -1,0 +1,15 @@
+models/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+*.log
+*.pth
+doc/요구사항.md
